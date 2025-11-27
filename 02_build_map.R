@@ -16,8 +16,8 @@ schools_pretty <-
   janitor::clean_names(case = "sentence")
 
 map <-
-  maplibre_view(schools_pretty, column = "School classification") |> 
-  add_layers_control(collapsible = TRUE)
+  maplibre_view(schools_pretty, column = "School classification") #|> 
+  # add_layers_control(collapsible = TRUE)
 
 # schools_seen <- schools_pretty |> filter(Checklist == TRUE)
 # schools_unseen <- schools_pretty |> filter(Checklist == FALSE)
